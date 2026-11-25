@@ -1,8 +1,8 @@
-# Shadowing the Sun I: Testing Synthetic Granulation Spectra with NEID Solar Eclipse Observations (Gonzalez et al. 2026)
+# Shadowing the Sun I: Testing Synthetic Granulation Spectra with NEID Solar Eclipse Observations ([Gonzalez et al. 2026](https://iopscience.iop.org/article/10.3847/1538-4357/aebc82))
 
 GRASS (GRanulation And Spectrum Simulator) is a Julia package designed to produce time series of stellar spectra with realistic line-shape changes from solar granulation. GRASS v1.0.x is described in detail in [Palumbo et al. (2022)](https://arxiv.org/abs/2110.11839) and GRASS v2.0.x is presented in [Palumbo et al. (2024a)](https://arxiv.org/abs/2405.07945).
 
-GRASS-E repurposes the GRASS software to produce granulation-driven solar spectra during a solar eclipse. GRASS-E is presented and validated against the 2023 October 14 solar eclipse in Gonzalez et al. 2026. This repository provides the scripts and required information to generate the models (via GPU) from Gonzalez et al. 2026. 
+GRASS-E repurposes the GRASS software to produce granulation-driven solar spectra during a solar eclipse. GRASS-E is presented and validated against the 2023 October 14 solar eclipse in [Gonzalez et al. 2026](https://iopscience.iop.org/article/10.3847/1538-4357/aebc82). This repository provides the scripts and required information to generate the models (via GPU) from [Gonzalez et al. 2026](https://iopscience.iop.org/article/10.3847/1538-4357/aebc82). 
 
 ## Installation
 
